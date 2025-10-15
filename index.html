@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SwiftCart — Home</title>
+  <link rel="stylesheet" href="./CSS/styles.css">
+</head>
+
+
+<body>
+  <!-- NAV -->
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <h2 class="logo">SwiftCart</h2>
+      </div>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger">☰</button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="mobile-menu" style="z-index: 999; background-color: rgba(0, 0, 0, 0.648);">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Elegant Products. Premium UI.</h1>
+        <p>SwiftCart — a demo e-commerce UI built to impress with simplicity, elegance, and modern responsiveness.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="products.html">Browse Products</a>
+          <a class="btn ghost" href="about.html">About</a>
+        </div>
+        <div class="promo">
+          <span class="badge">Limited Offer</span>
+          <p>Select premium items crafted with modern aesthetics.</p>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <img src="./assets/hero img.jpeg" alt="Hero Banner">
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="featured">
+      <h2>Featured Picks</h2>
+      <div class="featured-grid">
+        <article class="card small">
+          <img src="https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png" alt="Men's Jacket">
+          <h3>Men's Jacket</h3>
+          <p>$59.99</p>
+        </article>
+
+        <article class="card small">
+          <img src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png" alt="Backpack">
+          <h3>Backpack</h3>
+          <p>$39.99</p>
+        </article>
+
+        <article class="card small">
+          <img src="https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png" alt="Diamond Ring">
+          <h3>Diamond Ring</h3>
+          <p>$129.99</p>
+        </article>
+      </div>
+      <div class="cta-inner">
+        <a class="btn primary" href="products.html">All Products →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 SwiftCart</div>
+    <div class="muted">demo@swiftcart.local • +92 300 0000000</div>
+  </footer>
+
+  <script src="./JS/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Products — SwiftCart</title>
+    <link rel="stylesheet" href="./CSS/styles.css">
+</head>
+
+<body>
+    <!-- NAV (same as index) -->
+    <header>
+        <nav class="nav">
+            <div class="nav-left">
+                <h2 class="logo">SwiftCart</h2>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a class="active" href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger">☰</button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="products-hero">
+            <div class="controls">
+                <input id="search" class="search" placeholder="Search products..." />
+                <!-- category removed per your request: no categories -->
+            </div>
+        </section>
+
+        <section class="products-grid" id="product-container">
+            <!-- skeleton -->
+            <div class="skeleton-grid" id="loading"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>© 2025 SwiftCart</div>
+    </footer>
+
+    <!-- main.js handles fetching when on products page -->
+    <script src="./JS/main.js"></script>
+    <script src="./JS/products.js"></script>
+</body>
+
+</html>

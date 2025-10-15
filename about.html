@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>About — SwiftCart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="./CSS/styles.css">
+</head>
+
+<body>
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <h2 class="logo">SwiftCart</h2>
+      </div>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger">☰</button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main class="about-page">
+
+    <section class="about-hero">
+      <h1>About SwiftCart</h1>
+      <p>SwiftCart is a modern demo e-commerce UI built with simplicity, style, and responsiveness in mind. Designed to
+        showcase front-end skills through minimal yet elegant design principles.</p>
+    </section>
+
+    <!-- Feature Cards -->
+    <section class="team-cards">
+      <article class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnzk_HELlhbjK9Eik683xHsCIcfx0_wnXBgQ&s" alt="Modern Design">
+        <h3>Modern Design</h3>
+        <p>Glassy navbar, smooth transitions, and a well-balanced layout for an elegant shopping interface.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://freepngimg.com/download/responsive_web_design/9-2-responsive-web-design-png-file.png" alt="Responsive Layout">
+        <h3>Responsive Layout</h3>
+        <p>Fully responsive structure ensuring perfect viewing on desktops, tablets, and mobile devices.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/068/656/200/small_2x/speedometer-fast-icon-png.png" alt="Fast Performance" height="10px">
+        <h3>Fast Performance</h3>
+        <p>Optimized code ensures smooth browsing and seamless navigation across all pages.</p>
+      </article>
+    </section>
+
+    <!-- Our Services -->
+    <section class="services-section">
+      <h2>Our Services</h2>
+      <div class="services-cards">
+        <div class="service-card">
+          <i class="bi bi-cart-check"></i>
+          <h4>Smart Shopping</h4>
+          <p>Experience an efficient and stylish shopping UI that focuses on simplicity and performance.</p>
+        </div>
+
+        <div class="service-card">
+          <i class="bi bi-phone"></i>
+          <h4>Mobile First</h4>
+          <p>Every component is built mobile-first, ensuring great experience on all devices.</p>
+        </div>
+
+        <div class="service-card">
+          <i class="bi bi-lightning-charge"></i>
+          <h4>Lightning Fast</h4>
+          <p>Clean code and lightweight assets ensure quick load times and high responsiveness.</p>
+        </div>
+
+        <div class="service-card">
+          <i class="bi bi-star"></i>
+          <h4>Elegant UI</h4>
+          <p>Designed with attention to detail, featuring gold accents and balanced spacing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carousel -->
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="2000">
+          <img src="https://plus.unsplash.com/premium_photo-1664201890375-f8fa405cdb7d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZSUyMGNvbW1lcmNlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" class="d-block w-100" alt="UI Design" style="object-fit: contain;">
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="./assets/crousel-2.webp" class="d-block w-100" alt="Responsive Layout"  style="object-fit: contain;">
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="./assets/crousel-3.jpg" class="d-block w-100" alt="Shopping Experience" style="object-fit: contain;">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 SwiftCart | Designed for Educational Use</div>
+  </footer>
+
+  <script src="./JS/main.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</body>
+
+</html>

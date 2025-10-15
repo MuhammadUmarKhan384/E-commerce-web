@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — SwiftCart</title>
+    <link rel="stylesheet" href="./CSS/styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="nav-left">
+                <h2 class="logo">SwiftCart</h2>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a class="active" href="contact.html">Contact</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger">☰</button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-form">
+            <h1>Contact Us</h1>
+            <form id="contactForm" class="form">
+                <label>Full Name
+                    <input name="name" required />
+                </label>
+
+                <label>Email
+                    <input name="email" type="email" required />
+                </label>
+
+                <label>Message
+                    <textarea name="message" rows="5" required></textarea>
+                </label>
+
+                <button type="submit" class="btn primary">Submit</button>
+            </form>
+        </section>
+
+        <!-- Contact Section -->
+<section class="contact-map-section">
+  <h2 class="contact-heading">Our Location</h2>
+
+  <div class="map-container">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.8057313177144!2d67.06627297449672!3d24.81208054706497!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e7e6e7a03d3%3A0x42a7d36e4e5cccef!2sSaylani%20Welfare%20International%20Trust!5e0!3m2!1sen!2s!4v1715431342040!5m2!1sen!2s" 
+      width="600" 
+      height="450" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div>© 2025 SwiftCart</div>
+    </footer>
+
+    <script src="./JS/main.js"></script>
+    <script>
+        // basic validation demo
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const f = e.target;
+            if (!f.name.value.trim() || !f.email.value.trim() || !f.message.value.trim()) {
+                alert('Please fill all fields.');
+                return;
+            }
+            alert('Thanks! (demo form — does not send).');
+            f.reset();
+        });
+    </script>
+</body>
+
+</html>
